@@ -1,0 +1,1349 @@
+{
+  "info": {
+    "_postman_id": "73b37810-ac06-4e78-877d-0d51c1956351",
+    "name": "API de Livros SQLite",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53057637",
+    "_collection_link": "https://go.postman.co/collection/53057637-73b37810-ac06-4e78-877d-0d51c1956351?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:3000/",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            ""
+          ]
+        },
+        "description": "GET RAIZ"
+      },
+      "response": [
+        {
+          "name": "GET RAIZ",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "52"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"34-WjsDMqEpuNDcu+AcYx9FfLxpCzY\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:15:34 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mensagem\": \"API de Livros com SQLite funcionando!\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "GET http://localhost:3000/api/livros",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/livros",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros"
+          ]
+        },
+        "description": "GET LISTAR TODOS"
+      },
+      "response": [
+        {
+          "name": "GET LISTAR TODOS",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/livros",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1835"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"72b-iv8o/LHfr2OTQDNtgyTmprVddu0\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:16:57 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"dados\": [\n        {\n            \"id\": 1,\n            \"titulo\": \"Dom Casmurro\",\n            \"autor\": \"Machado de Assis\",\n            \"ano\": 1899,\n            \"genero\": \"Romance\",\n            \"nota\": 9.2,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 2,\n            \"titulo\": \"O Hobbit\",\n            \"autor\": \"J.R.R. Tolkien\",\n            \"ano\": 1937,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.5,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 3,\n            \"titulo\": \"1984\",\n            \"autor\": \"George Orwell\",\n            \"ano\": 1949,\n            \"genero\": \"Ficcao\",\n            \"nota\": 9.4,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 4,\n            \"titulo\": \"A Revolucao dos Bichos\",\n            \"autor\": \"George Orwell\",\n            \"ano\": 1945,\n            \"genero\": \"Ficcao\",\n            \"nota\": 9,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 5,\n            \"titulo\": \"Harry Potter e a Pedra Filosofal\",\n            \"autor\": \"J.K. Rowling\",\n            \"ano\": 1997,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.3,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 6,\n            \"titulo\": \"O Pequeno Principe\",\n            \"autor\": \"Antoine de Saint-Exupery\",\n            \"ano\": 1943,\n            \"genero\": \"Infantil\",\n            \"nota\": 9.1,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 7,\n            \"titulo\": \"Percy Jackson e o Ladrao de Raios\",\n            \"autor\": \"Rick Riordan\",\n            \"ano\": 2005,\n            \"genero\": \"Fantasia\",\n            \"nota\": 8.8,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 8,\n            \"titulo\": \"Capitaes da Areia\",\n            \"autor\": \"Jorge Amado\",\n            \"ano\": 1937,\n            \"genero\": \"Romance\",\n            \"nota\": 8.9,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 9,\n            \"titulo\": \"Senhora\",\n            \"autor\": \"Jose de Alencar\",\n            \"ano\": 1875,\n            \"genero\": \"Romance\",\n            \"nota\": 8.5,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 10,\n            \"titulo\": \"It: A Coisa\",\n            \"autor\": \"Stephen King\",\n            \"ano\": 1986,\n            \"genero\": \"Terror\",\n            \"nota\": 8.7,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        }\n    ],\n    \"paginacao\": {\n        \"pagina_atual\": 1,\n        \"itens_por_pagina\": 10,\n        \"total_itens\": 20,\n        \"total_paginas\": 2\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/1",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/livros/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "1"
+          ]
+        },
+        "description": "GET POR ID VÁLIDO"
+      },
+      "response": [
+        {
+          "name": "GET POR ID VÁLIDO",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/livros/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "170"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"aa-kSZgcee5DigyTrHZ8tsgphmBO6w\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:18:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 1,\n    \"titulo\": \"Dom Casmurro\",\n    \"autor\": \"Machado de Assis\",\n    \"ano\": 1899,\n    \"genero\": \"Romance\",\n    \"nota\": 9.2,\n    \"created_at\": \"2026-04-09 19:02:37\",\n    \"updated_at\": \"2026-04-09 19:02:37\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/999",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/livros/999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "999"
+          ]
+        },
+        "description": "GET POR ID INVÁLIDO"
+      },
+      "response": [
+        {
+          "name": "GET POR ID INVÁLIDO",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/livros/999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "999"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "32"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"20-zp35PVJ89w/9U1es6c0fu9scspA\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:22:28 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"erro\": \"Livro não encontrado\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros?genero=Fantasia",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/livros?genero=Fantasia",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros"
+          ],
+          "query": [
+            {
+              "key": "genero",
+              "value": "Fantasia"
+            }
+          ]
+        },
+        "description": "GET COM FILTRO"
+      },
+      "response": [
+        {
+          "name": "GET COM FILTRO",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/livros?genero=Fantasia",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros"
+              ],
+              "query": [
+                {
+                  "key": "genero",
+                  "value": "Fantasia"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "805"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"325-dvYSVD4BmBxV+xedf4pF3aSM1fw\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:23:30 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"dados\": [\n        {\n            \"id\": 2,\n            \"titulo\": \"O Hobbit\",\n            \"autor\": \"J.R.R. Tolkien\",\n            \"ano\": 1937,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.5,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 5,\n            \"titulo\": \"Harry Potter e a Pedra Filosofal\",\n            \"autor\": \"J.K. Rowling\",\n            \"ano\": 1997,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.3,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 7,\n            \"titulo\": \"Percy Jackson e o Ladrao de Raios\",\n            \"autor\": \"Rick Riordan\",\n            \"ano\": 2005,\n            \"genero\": \"Fantasia\",\n            \"nota\": 8.8,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 14,\n            \"titulo\": \"Coraline\",\n            \"autor\": \"Neil Gaiman\",\n            \"ano\": 2002,\n            \"genero\": \"Fantasia\",\n            \"nota\": 8.7,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        }\n    ],\n    \"paginacao\": {\n        \"pagina_atual\": 1,\n        \"itens_por_pagina\": 10,\n        \"total_itens\": 4,\n        \"total_paginas\": 1\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros?ordem=nota&direcao=desc",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/livros?ordem=nota&direcao=desc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros"
+          ],
+          "query": [
+            {
+              "key": "ordem",
+              "value": "nota"
+            },
+            {
+              "key": "direcao",
+              "value": "desc"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "GET COM ORDENAÇÃO",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/livros?ordem=nota&direcao=desc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros"
+              ],
+              "query": [
+                {
+                  "key": "ordem",
+                  "value": "nota"
+                },
+                {
+                  "key": "direcao",
+                  "value": "desc"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1861"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"745-EJG9RULpfe2Z+WYoyrbp7dStFRA\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:24:51 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"dados\": [\n        {\n            \"id\": 2,\n            \"titulo\": \"O Hobbit\",\n            \"autor\": \"J.R.R. Tolkien\",\n            \"ano\": 1937,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.5,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 3,\n            \"titulo\": \"1984\",\n            \"autor\": \"George Orwell\",\n            \"ano\": 1949,\n            \"genero\": \"Ficcao\",\n            \"nota\": 9.4,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 5,\n            \"titulo\": \"Harry Potter e a Pedra Filosofal\",\n            \"autor\": \"J.K. Rowling\",\n            \"ano\": 1997,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.3,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 19,\n            \"titulo\": \"Orgulho e Preconceito\",\n            \"autor\": \"Jane Austen\",\n            \"ano\": 1813,\n            \"genero\": \"Romance\",\n            \"nota\": 9.3,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 1,\n            \"titulo\": \"Dom Casmurro\",\n            \"autor\": \"Machado de Assis\",\n            \"ano\": 1899,\n            \"genero\": \"Romance\",\n            \"nota\": 9.2,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 6,\n            \"titulo\": \"O Pequeno Principe\",\n            \"autor\": \"Antoine de Saint-Exupery\",\n            \"ano\": 1943,\n            \"genero\": \"Infantil\",\n            \"nota\": 9.1,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 15,\n            \"titulo\": \"Memorias Postumas de Bras Cubas\",\n            \"autor\": \"Machado de Assis\",\n            \"ano\": 1881,\n            \"genero\": \"Romance\",\n            \"nota\": 9.1,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 4,\n            \"titulo\": \"A Revolucao dos Bichos\",\n            \"autor\": \"George Orwell\",\n            \"ano\": 1945,\n            \"genero\": \"Ficcao\",\n            \"nota\": 9,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 18,\n            \"titulo\": \"A Menina que Roubava Livros\",\n            \"autor\": \"Markus Zusak\",\n            \"ano\": 2005,\n            \"genero\": \"Drama\",\n            \"nota\": 9,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 8,\n            \"titulo\": \"Capitaes da Areia\",\n            \"autor\": \"Jorge Amado\",\n            \"ano\": 1937,\n            \"genero\": \"Romance\",\n            \"nota\": 8.9,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        }\n    ],\n    \"paginacao\": {\n        \"pagina_atual\": 1,\n        \"itens_por_pagina\": 10,\n        \"total_itens\": 20,\n        \"total_paginas\": 2\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros?pagina=1&limite=5",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/livros?pagina=1&limite=5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros"
+          ],
+          "query": [
+            {
+              "key": "pagina",
+              "value": "1"
+            },
+            {
+              "key": "limite",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "GET COM PAGINAÇÃO",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/livros?pagina=1&limite=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros"
+              ],
+              "query": [
+                {
+                  "key": "pagina",
+                  "value": "1"
+                },
+                {
+                  "key": "limite",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "957"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"3bd-67Qp/JHngCW2OHycfrSWS1yEnLQ\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:25:44 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"dados\": [\n        {\n            \"id\": 1,\n            \"titulo\": \"Dom Casmurro\",\n            \"autor\": \"Machado de Assis\",\n            \"ano\": 1899,\n            \"genero\": \"Romance\",\n            \"nota\": 9.2,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 2,\n            \"titulo\": \"O Hobbit\",\n            \"autor\": \"J.R.R. Tolkien\",\n            \"ano\": 1937,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.5,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 3,\n            \"titulo\": \"1984\",\n            \"autor\": \"George Orwell\",\n            \"ano\": 1949,\n            \"genero\": \"Ficcao\",\n            \"nota\": 9.4,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 4,\n            \"titulo\": \"A Revolucao dos Bichos\",\n            \"autor\": \"George Orwell\",\n            \"ano\": 1945,\n            \"genero\": \"Ficcao\",\n            \"nota\": 9,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        },\n        {\n            \"id\": 5,\n            \"titulo\": \"Harry Potter e a Pedra Filosofal\",\n            \"autor\": \"J.K. Rowling\",\n            \"ano\": 1997,\n            \"genero\": \"Fantasia\",\n            \"nota\": 9.3,\n            \"created_at\": \"2026-04-09 19:02:37\",\n            \"updated_at\": \"2026-04-09 19:02:37\"\n        }\n    ],\n    \"paginacao\": {\n        \"pagina_atual\": 1,\n        \"itens_por_pagina\": 5,\n        \"total_itens\": 20,\n        \"total_paginas\": 4\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Ensaio sobre a Cegueira\",\r\n  \"autor\": \"Jose Saramago\",\r\n  \"ano\": 1995,\r\n  \"genero\": \"Drama\",\r\n  \"nota\": 9.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "POST VÁLIDO",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"Ensaio sobre a Cegueira\",\r\n  \"autor\": \"Jose Saramago\",\r\n  \"ano\": 1995,\r\n  \"genero\": \"Drama\",\r\n  \"nota\": 9.0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "223"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"df-BAwj+BZI3G+OIYc4CAGaHNVFzr0\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:27:19 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mensagem\": \"Livro criado com sucesso\",\n    \"livro\": {\n        \"id\": 21,\n        \"titulo\": \"Ensaio sobre a Cegueira\",\n        \"autor\": \"Jose Saramago\",\n        \"ano\": 1995,\n        \"genero\": \"Drama\",\n        \"nota\": 9,\n        \"created_at\": \"2026-04-09 19:27:19\",\n        \"updated_at\": \"2026-04-09 19:27:19\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": 0,\r\n  \"genero\": \"\",\r\n  \"nota\": 12\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "POST INVÁLIDO",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": 0,\r\n  \"genero\": \"\",\r\n  \"nota\": 12\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "159"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"9f-Eo0RjB6HDf/Ltc90YxijJuA3tJc\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:28:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"erros\": [\n        \"Título é obrigatório\",\n        \"Autor é obrigatório\",\n        \"Ano deve ser um número maior que zero\",\n        \"Gênero é obrigatório\",\n        \"Nota deve estar entre 0 e 10\"\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/1",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Dom Casmurro - Edicao Especial\",\r\n  \"autor\": \"Machado de Assis\",\r\n  \"ano\": 1899,\r\n  \"genero\": \"Romance\",\r\n  \"nota\": 9.4\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "PUT VÁLIDO",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"Dom Casmurro - Edicao Especial\",\r\n  \"autor\": \"Machado de Assis\",\r\n  \"ano\": 1899,\r\n  \"genero\": \"Romance\",\r\n  \"nota\": 9.4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "240"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"f0-NN+SLu0op8902zQWpdZJ7yZ+Pn0\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:31:21 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mensagem\": \"Livro atualizado com sucesso\",\n    \"livro\": {\n        \"id\": 1,\n        \"titulo\": \"Dom Casmurro - Edicao Especial\",\n        \"autor\": \"Machado de Assis\",\n        \"ano\": 1899,\n        \"genero\": \"Romance\",\n        \"nota\": 9.4,\n        \"created_at\": \"2026-04-09 19:02:37\",\n        \"updated_at\": \"2026-04-09 19:31:21\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/1",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "PUT INVÁLIDO",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "1"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "159"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"9f-Eo0RjB6HDf/Ltc90YxijJuA3tJc\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:32:16 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"erros\": [\n        \"Título é obrigatório\",\n        \"Autor é obrigatório\",\n        \"Ano deve ser um número maior que zero\",\n        \"Gênero é obrigatório\",\n        \"Nota deve estar entre 0 e 10\"\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/999",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros/999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "999"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "PUT INEXISTENTE",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros/999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "999"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "32"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"20-zp35PVJ89w/9U1es6c0fu9scspA\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:34:47 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"erro\": \"Livro não encontrado\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/3",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "3"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "DELETE VÁLIDO",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "3"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:37:35 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "http://localhost:3000/api/livros/999",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/livros/999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "livros",
+            "999"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "DELETE INVÁLIDO",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"\",\r\n  \"autor\": \"\",\r\n  \"ano\": -1,\r\n  \"genero\": \"\",\r\n  \"nota\": 15\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/livros/999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "livros",
+                "999"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "32"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"20-zp35PVJ89w/9U1es6c0fu9scspA\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 09 Apr 2026 19:39:04 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"erro\": \"Livro não encontrado\"\n}"
+        }
+      ]
+    }
+  ]
+}
